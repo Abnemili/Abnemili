@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-sigma-rosy-98.vercel.app"><b>🌐 Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://abdelmoula.vercel.app"><b>🌐 Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/Abnemili/mezan-showcase"><b>Featured project: MÉZAN</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/Abnemili/Taskflow-Showcase"><b>Featured project: TaskFlow</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/abdelmoula-nemili/">LinkedIn</a> &nbsp;·&nbsp;
